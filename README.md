@@ -17,7 +17,7 @@
 
 ## 🚀 About Me
 
-I am an **AI & Full Stack Developer** based in Pune, India, with a strong passion for building intelligent solutions and scalable web applications. I enjoy tackling complex problems, learning new technologies, and contributing to innovative projects.
+I am an **AI-ML Developer & Full Stack Developer & Java Developer** based in Pune, India, with a strong passion for building intelligent solutions and scalable web applications. I enjoy tackling complex problems, learning new technologies, and contributing to innovative projects.
 
 - 🧠 **Current Focus:** Building AI-driven applications and robust backend systems.
 - 🔭 **Interests:** Artificial Intelligence, Machine Learning, Full Stack Development, and Cloud Computing.
