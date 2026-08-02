@@ -80,33 +80,7 @@ I am an **AI & Full Stack Developer** based in Pune, India, with a strong passio
 </p>
 </details>
 
----
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&count_private=true&include_all_commits=true"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF&langs_count=10"/>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sorathiyalaksh37&theme=react-dark&bg_color=0D1117&hide_border=true&area=true&area_color=00D4FF&line=00D4FF&point=00D4FF&color=FFFFFF"/>
-</div>
-
----
-
-## 📈 Weekly Development Breakdown
-
-<!--START_SECTION:waka-->
-text
-JavaScript    █████████████████░░░   70.82%
-CSS           █░░░░░░░░░░░░░░░░░░░   2.77%
-Python        ██████░░░░░░░░░░░░░░   12.50%
-Java          ████░░░░░░░░░░░░░░░░   8.91%
-Other         ██░░░░░░░░░░░░░░░░░░   5.00%
-<!--END_SECTION:waka-->
 
 ---
 
