@@ -71,7 +71,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 
 </div>
 
-## 🏙️ 3D Isometric Contribution Skyline
+## 🏙️ 3D Contribution Skyline
 
 <div align="center">
   <picture>
@@ -81,13 +81,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
   </picture>
 </div>
 
-## 📊 GitHub Analytics & Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=sorathiyalaksh37-lang&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" width="100%" />
-  </a>
-</p>
+## 📊 GitHub Analytics
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&count_private=true&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117"/>
@@ -101,8 +95,6 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sorathiyalaksh37-lang&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 </p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🔗 Let's Connect
 
