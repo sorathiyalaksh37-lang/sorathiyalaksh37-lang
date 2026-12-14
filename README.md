@@ -92,10 +92,20 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37-lang&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117"/>
 </p>
 
+## 🐍 Watch the Snake Eat My Contributions!
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
 ## 🔗 Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/aksh-sorathiya-2a895632b" target="_blank">
+  <a href="https://www.linkedin.com/in/laksh-sorathiya/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:sorathiyalaksh37@gmail.com" target="_blank">
