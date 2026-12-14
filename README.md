@@ -92,8 +92,6 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37-lang&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117"/>
 </p>
 
-## 🐍 Watch the Snake Eat My Contributions!
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake-dark.svg" />
