@@ -71,16 +71,6 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 
 </div>
 
-## 🏙️ 3D Contribution Skyline
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-season-animate.svg" />
-    <img alt="3D Isometric Contribution Graph" src="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
-  </picture>
-</div>
-
 ## 📊 GitHub Analytics
 
 <p align="center">
@@ -91,14 +81,6 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37-lang&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117"/>
 </p>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
 
 ## 🔗 Let's Connect
 
