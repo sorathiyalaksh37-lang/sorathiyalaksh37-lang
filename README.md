@@ -1,88 +1,113 @@
-# 👨‍💻 Laksh Sorathiya
-
+<!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Building+Intelligent+Solutions+with+AI;Full+Stack+Developer+%7C+Backend+Engineer;AI-ML+Engineer+%7C+Problem+Solver;4%2B+Years+of+Coding+Experience;Passionate+about+Innovation+%26+Technology&font=Fira%20Code&center=true&width=500&height=45&color=00D4FF&vCenter=true&size=22&pause=1000">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:00599C,100:092E20&height=200&section=header&text=Laksh%20Sorathiya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ML%20Engineer%20|%20Full%20Stack%20Developer%20|%20Backend%20Architect&descAlignY=58&descSize=18" width="100%"/>
 </p>
 
+<!-- Advanced Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Building+Intelligent+Solutions+with+AI+%F0%9F%A4%96;Full+Stack+Developer+%7C+Backend+Engineer+%F0%9F%9A%80;AI-ML+Engineer+%7C+Deep+Learning+Enthusiast+%F0%9F%A7%A0;4%2B+Years+of+Coding+Experience+%F0%9F%92%BB;Turning+Complex+Problems+into+Scalable+Code+%E2%9A%A1&font=Fira%20Code&weight=600&center=true&width=650&height=50&color=00D4FF&vCenter=true&size=22&pause=1000">
+</p>
+
+<!-- Profile Views, Followers & Repo Badges -->
 <p align="center">
   <a href="https://github.com/sorathiyalaksh37">
-    <img src="https://komarev.com/ghpvc/?username=sorathiyalaksh37&color=00D4FF&style=flat-square&label=Profile+Views" alt="Profile views"/>
+    <img src="https://komarev.com/ghpvc/?username=sorathiyalaksh37&color=00D4FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
   </a>
   <a href="https://github.com/sorathiyalaksh37?tab=followers">
-    <img src="https://img.shields.io/github/followers/sorathiyalaksh37?label=Followers&style=social" alt="Followers"/>
+    <img src="https://img.shields.io/github/followers/sorathiyalaksh37?label=Followers&style=for-the-badge&color=00D4FF&logo=github" alt="Followers"/>
+  </a>
+  <a href="https://github.com/sorathiyalaksh37?tab=repositories">
+    <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full%20Stack-00D4FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus"/>
   </a>
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🚀 About Me
 
-I am an **AI-ML Developer & Full Stack Developer & Java Developer** based in Pune, India, with a strong passion for building intelligent solutions and scalable web applications. I enjoy tackling complex problems, learning new technologies, and contributing to innovative projects.
+<img align="right" alt="Coding Animation" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-- 🧠 **Current Focus:** Building AI-driven applications and robust backend systems.
-- 🔭 **Interests:** Artificial Intelligence, Machine Learning, Full Stack Development, and Cloud Computing.
-- 💬 **Ask me about:** Python, AI/ML, React, Next.js, and API Development.
+I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pune, India** 🇮🇳, passionate about building intelligent systems and scalable web architectures. I thrive on solving complex algorithmic problems, experimenting with next-gen AI models, and crafting seamless user experiences.
+
+- 🧠 **Current Focus:** Building AI-driven applications, LLM integrations & robust backend microservices.
+- 🔭 **Interests:** Artificial Intelligence, Deep Learning, Full Stack Web Development & Cloud Architecture.
+- 💬 **Ask me about:** `Python`, `AI/ML`, `React`, `Next.js`, `Java`, `FastAPI`, and `System Design`.
+- ⚡ **Fun Fact:** I turn caffeine into neural networks and scalable APIs!
 - 📫 **Reach me at:** [sorathiyalaksh37@gmail.com](mailto:sorathiyalaksh37@gmail.com)
 
----
+<br clear="right"/>
 
-## 🛠️ Technology Stack
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<details open>
-<summary><b>💻 Programming Languages</b></summary>
+## 🛠️ Advanced Technology Stack
+
+<div align="center">
+
+### 💻 Programming Languages
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,c&perline=6" />
+</a>
+
+### 🚀 Frameworks & Libraries
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,angular,django,fastapi,flask&perline=6" />
+</a>
 <br>
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-</p>
-</details>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 
-<details open>
-<summary><b>🚀 Frameworks & Libraries</b></summary>
+### 🤖 AI, Machine Learning & Data Science
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&perline=6" />
+</a>
 <br>
-<p align="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+
+### 🗄️ Databases & Cloud Platforms
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,gcp,firebase&perline=6" />
+</a>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🐍 Contribution Snake Game
+
+<!-- This renders the famous GitHub Contribution Snake animation once you set up the workflow below -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37/sorathiyalaksh37/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37/sorathiyalaksh37/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/sorathiyalaksh37/sorathiyalaksh37/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 📊 GitHub Analytics & Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=sorathiyalaksh37&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" width="100%" />
+  </a>
 </p>
-</details>
 
-<details open>
-<summary><b>🤖 AI & Machine Learning</b></summary>
-<br>
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117"/>
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sorathiyalaksh37&theme=tokyonight&border=00D4FF&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0D1117"/>
 </p>
-</details>
 
-<details open>
-<summary><b>🗄️ Databases & Cloud</b></summary>
-<br>
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117"/>
 </p>
-</details>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sorathiyalaksh37&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+</p>
 
-
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🔗 Let's Connect
 
@@ -102,6 +127,8 @@ I am an **AI-ML Developer & Full Stack Developer & Java Developer** based in Pun
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Building%20intelligent%20solutions%20with%20AI%2C%20one%20line%20of%20code%20at%20a%20time.&author=Laksh%20Sorathiya"/>
 </p>
 
-<div align="center">
-  <sub>Built with ❤️ by Laksh Sorathiya</sub>
-</div>
+<!-- Animated Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:092E20,50:00599C,100:00D4FF&height=120&section=footer&text=Built%20with%20%E2%9D%A4%EF%B8%8F%20by%20Laksh%20Sorathiya&fontSize=18&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
+</p>
+
