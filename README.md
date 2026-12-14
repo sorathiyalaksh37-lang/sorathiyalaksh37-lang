@@ -94,7 +94,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&count_private=true&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117"/>
   <img height="180em" src="https://streak-stats.demolab.com/?user=sorathiyalaksh37-lang&theme=tokyonight&border=00D4FF&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0D1117"/>
 </p>
 
@@ -130,5 +130,6 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:092E20,50:00599C,100:00D4FF&height=120&section=footer&text=Built%20with%20%E2%9D%A4%EF%B8%8F%20by%20Laksh%20Sorathiya&fontSize=18&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
 </p>
+
 
 
