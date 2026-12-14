@@ -39,7 +39,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 🛠️ Advanced Technology Stack
+## 🛠️ Technology Stack
 
 <div align="center">
 
@@ -91,8 +91,6 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37-lang&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117"/>
 </p>
-
-## 🐍 Snake Eating My Contributions
 
 <div align="center">
   <picture>
