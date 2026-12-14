@@ -8,15 +8,15 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Building+Intelligent+Solutions+with+AI+%F0%9F%A4%96;Full+Stack+Developer+%7C+Backend+Engineer+%F0%9F%9A%80;AI-ML+Engineer+%7C+Deep+Learning+Enthusiast+%F0%9F%A7%A0;4%2B+Years+of+Coding+Experience+%F0%9F%92%BB;Turning+Complex+Problems+into+Scalable+Code+%E2%9A%A1&font=Fira%20Code&weight=600&center=true&width=650&height=50&color=00D4FF&vCenter=true&size=22&pause=1000">
 </p>
 
-<!-- Profile Views, Followers & Repo Badges -->
+<!-- Profile Views, Followers & Focus Badges -->
 <p align="center">
-  <a href="https://github.com/sorathiyalaksh37">
-    <img src="https://komarev.com/ghpvc/?username=sorathiyalaksh37&color=00D4FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://github.com/sorathiyalaksh37-lang">
+    <img src="https://komarev.com/ghpvc/?username=sorathiyalaksh37-lang&color=00D4FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
   </a>
-  <a href="https://github.com/sorathiyalaksh37?tab=followers">
-    <img src="https://img.shields.io/github/followers/sorathiyalaksh37?label=Followers&style=for-the-badge&color=00D4FF&logo=github" alt="Followers"/>
+  <a href="https://github.com/sorathiyalaksh37-lang?tab=followers">
+    <img src="https://img.shields.io/github/followers/sorathiyalaksh37-lang?label=Followers&style=for-the-badge&color=00D4FF&logo=github" alt="Followers"/>
   </a>
-  <a href="https://github.com/sorathiyalaksh37?tab=repositories">
+  <a href="https://github.com/sorathiyalaksh37-lang?tab=repositories">
     <img src="https://img.shields.io/badge/Focus-AI%20%26%20Full%20Stack-00D4FF?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus"/>
   </a>
 </p>
@@ -73,14 +73,13 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 🐍 Contribution Snake Game
+## 🏙️ 3D Isometric Contribution Skyline
 
-<!-- This renders the famous GitHub Contribution Snake animation once you set up the workflow below -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37/sorathiyalaksh37/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37/sorathiyalaksh37/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/sorathiyalaksh37/sorathiyalaksh37/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-season-animate.svg" />
+    <img alt="3D Isometric Contribution Graph" src="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
   </picture>
 </div>
 
@@ -90,21 +89,21 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=sorathiyalaksh37&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" width="100%" />
+    <img src="https://github-profile-trophy.vercel.app/?username=sorathiyalaksh37-lang&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117"/>
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sorathiyalaksh37&theme=tokyonight&border=00D4FF&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0D1117"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117"/>
+  <img height="180em" src="https://streak-stats.demolab.com/?user=sorathiyalaksh37-lang&theme=tokyonight&border=00D4FF&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0D1117"/>
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37-lang&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sorathiyalaksh37&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sorathiyalaksh37-lang&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
@@ -118,7 +117,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
   <a href="mailto:sorathiyalaksh37@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/sorathiyalaksh37" target="_blank">
+  <a href="https://github.com/sorathiyalaksh37-lang" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
