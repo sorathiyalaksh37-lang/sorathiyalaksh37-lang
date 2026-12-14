@@ -71,8 +71,6 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
 ## 🏙️ 3D Isometric Contribution Skyline
 
 <div align="center">
@@ -82,8 +80,6 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
     <img alt="3D Isometric Contribution Graph" src="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
   </picture>
 </div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 📊 GitHub Analytics & Trophies
 
