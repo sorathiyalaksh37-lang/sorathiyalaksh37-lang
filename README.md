@@ -84,7 +84,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&count_private=true&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117"/>
   <img height="180em" src="https://streak-stats.demolab.com/?user=sorathiyalaksh37-lang&theme=tokyonight&border=00D4FF&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0D1117"/>
 </p>
 
