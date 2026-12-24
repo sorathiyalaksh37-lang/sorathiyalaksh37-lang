@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:00599C,100:092E20&height=200&section=header&text=Laksh%20Sorathiya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ML%20Engineer%20|%20Full%20Stack%20Developer%20|%20Backend%20Architect&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:00599C,100:092E20&height=200&section=header&text=Laksh%20Sorathiya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ML%20Engineer%20|%20Full%20Stack%20Developer%20|%20Backend%20Architect&descAlignY=58&descSize=18" width="100%" alt="Header Banner"/>
 </p>
 
 <!-- Advanced Typing Animation -->
@@ -21,11 +21,11 @@
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider"/>
 
 ## 🚀 About Me
 
-<img align="right" alt="Coding Animation" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+<img align="right" alt="Coding Animation" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
 I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pune, India** 🇮🇳, passionate about building intelligent systems and scalable web architectures. I thrive on solving complex algorithmic problems, experimenting with next-gen AI models, and crafting seamless user experiences.
 
@@ -37,7 +37,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 
 <br clear="right"/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider"/>
 
 ## 🛠️ Technology Stack
 
@@ -52,14 +52,14 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=nextjs,react,angular,django,fastapi,flask&perline=6" alt="Frameworks and Libraries"/>
 </a>
-<br>
+<br/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 
 ### 🤖 AI, Machine Learning & Data Science
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&perline=6" alt="AI and ML"/>
 </a>
-<br>
+<br/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
@@ -71,19 +71,36 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider"/>
+
+## 🏙️ 3D Contribution Skyline
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-season-animate.svg" />
+    <img alt="3D Isometric Contribution Graph" src="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/main/profile-3d-contrib/profile-night-view.svg" width="100%" />
+  </picture>
+</div>
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sorathiyalaksh37-lang&theme=tokyonight&border=00D4FF&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0D1117" alt="GitHub Streak"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117" alt="GitHub Stats"/>
+  <img height="180" src="https://streak-stats.demolab.com/?user=sorathiyalaksh37-lang&theme=tokyonight&border=00D4FF&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0D1117" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sorathiyalaksh37-lang&bg_color=0D1117&color=00D4FF&line=00D4FF&point=FFFFFF&area=true&hide_border=false&custom_title=Contribution%20Activity%20Graph" width="100%" alt="GitHub Activity Graph"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37-lang&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117" alt="Most Used Languages"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/sorathiyalaksh37-lang/sorathiyalaksh37-lang/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
 
 ## 🔗 Let's Connect
 
@@ -99,11 +116,9 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
   </a>
 </p>
 
-<div align="center">
-
-> *"Building intelligent solutions with AI, one line of code at a time."* — **Laksh Sorathiya**
-
-</div>
+<p align="center">
+  <i>"Building intelligent solutions with AI, one line of code at a time."</i> — <b>Laksh Sorathiya</b>
+</p>
 
 <!-- Animated Footer Wave -->
 <p align="center">
