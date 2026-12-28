@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:00599C,100:092E20&height=200&section=header&text=Laksh%20Sorathiya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ML%20Engineer%20|%20Full%20Stack%20Developer%20|%20Backend%20Architect&descAlignY=58&descSize=18" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:00599C,100:092E20&height=200&section=header&text=Laksh%20Sorathiya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ML%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Backend%20Architect&descAlignY=58&descSize=18" width="100%" alt="Header Banner"/>
 </p>
 
 <!-- Advanced Typing Animation -->
@@ -44,11 +44,13 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <div align="center">
 
 ### 💻 Programming Languages
+
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,c&perline=6" alt="Programming Languages"/>
 </a>
 
 ### 🚀 Frameworks & Libraries
+
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=nextjs,react,angular,django,fastapi,flask&perline=6" alt="Frameworks and Libraries"/>
 </a>
@@ -56,6 +58,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 
 ### 🤖 AI, Machine Learning & Data Science
+
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&perline=6" alt="AI and ML"/>
 </a>
@@ -65,6 +68,7 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 
 ### 🗄️ Databases & Cloud Platforms
+
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,gcp,firebase&perline=6" alt="Databases and Cloud"/>
 </a>
@@ -86,12 +90,12 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117" alt="GitHub Stats"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=sorathiyalaksh37-lang&show_icons=true&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&icon_color=00D4FF&bg_color=0D1117" alt="GitHub Stats"/>
   <img height="180" src="https://streak-stats.demolab.com/?user=sorathiyalaksh37-lang&theme=tokyonight&border=00D4FF&stroke=00D4FF&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&background=0D1117" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sorathiyalaksh37-lang&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117" alt="Most Used Languages"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sorathiyalaksh37-lang&layout=compact&langs_count=8&theme=tokyonight&border_color=00D4FF&title_color=00D4FF&bg_color=0D1117" alt="Most Used Languages"/>
 </p>
 
 <div align="center">
@@ -105,13 +109,13 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 ## 🔗 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/laksh-sorathiya/" target="_blank">
+  <a href="https://www.linkedin.com/in/laksh-sorathiya/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:sorathiyalaksh37@gmail.com" target="_blank">
+  <a href="mailto:sorathiyalaksh37@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://github.com/sorathiyalaksh37-lang" target="_blank">
+  <a href="https://github.com/sorathiyalaksh37-lang">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
@@ -124,5 +128,4 @@ I am an **AI-ML Developer, Full Stack Developer & Java Developer** based in **Pu
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:092E20,50:00599C,100:00D4FF&height=120&section=footer&text=Built%20with%20%E2%9D%A4%EF%B8%8F%20by%20Laksh%20Sorathiya&fontSize=18&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%" alt="Footer Wave"/>
 </p>
-
 
